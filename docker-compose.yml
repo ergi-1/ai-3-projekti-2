@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  simulation_server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: python -m mcp_servers.simulation_server
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  policy_server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: python -m mcp_servers.policy_server
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+
+  supervisor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: python -m workflows.hitl_supervisor
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    stdin_open: true
+    tty: true
+    depends_on:
+      - simulation_server
+      - policy_server

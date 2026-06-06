@@ -1,0 +1,35 @@
+{
+  "best_utility_score": -1000.4164,
+  "best_policy": {
+    "transmission_prob": 0.08,
+    "mask_mandate": true,
+    "use_dynamic_lockdown": false,
+    "vaccination_campaign": true,
+    "vaccination_rate": 6
+  },
+  "best_metrics": {
+    "peak_active_rate": 56,
+    "total_deceased": 1,
+    "attack_rate": 99,
+    "gridlock_days": 0.0,
+    "utility_score": -1000.4164
+  },
+  "runs_history": [
+    {
+      "policy": {
+        "transmission_prob": 0.08,
+        "mask_mandate": true,
+        "use_dynamic_lockdown": false,
+        "vaccination_campaign": true,
+        "vaccination_rate": 6
+      },
+      "metrics": {
+        "peak_active_rate": 56,
+        "total_deceased": 1,
+        "attack_rate": 99,
+        "gridlock_days": 0.0
+      },
+      "score": -1000.4164
+    }
+  ]
+}

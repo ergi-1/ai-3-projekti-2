@@ -1,0 +1,6 @@
+mcp>=0.1.0
+rich>=13.0.0
+openai>=1.0.0
+chromadb>=0.4.0
+crewai>=0.1.0
+pytest>=7.0.0
